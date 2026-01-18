@@ -1,0 +1,3 @@
+Karol|Facil|5|20|6
+Jorge|Facil|6|20|6
+Rosani|Facil|6|20|6
